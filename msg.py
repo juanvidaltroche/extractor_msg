@@ -37,7 +37,7 @@ for archivo in os.listdir(carpeta):
                 "Cuerpo (resumen)": cuerpo
             })
         except Exception as e:
-            print(f"⚠️ Error leyendo {archivo}: {e}")
+            print(f"Error leyendo {archivo}: {e}")
 
 # Convertimos a DataFrame
 df = pd.DataFrame(datos)
@@ -45,4 +45,5 @@ df = pd.DataFrame(datos)
 # Guardamos en Excel
 df.to_excel("correos.xlsx", index=False, engine="openpyxl")
 
-print("✅ Datos exportados a correos.xlsx")
+print("Datos exportados a correos.xlsx")
+
